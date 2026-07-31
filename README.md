@@ -1,3 +1,5 @@
+## Me
+
 I study Neuroscience and Psychology at the University of California, Berkeley, where I am developing a computational background in neuroscience and biology. 
 
 I am interested in building models that help explain how complex biological systems give rise to behavior. My long term goal is to use computational methods to better understand the brain, mental illness, and disease.

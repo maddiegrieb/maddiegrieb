@@ -56,7 +56,7 @@ Some of the topics I have recently been working on include:
 
 ## Outside of Research
 
-When I am not reading papers or programming, I enjoy distance running, strength training, and spending time outdoors.
+When I am not reading papers or programming, I enjoy hanging out with my dogs, strength training, and spending time outdoors.
 
 ---
 

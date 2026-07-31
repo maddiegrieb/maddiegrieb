@@ -1,5 +1,3 @@
-## ME
-
 I study Neuroscience and Psychology at the University of California, Berkeley, where I am developing a computational background in neuroscience and biology. 
 
 I am interested in building models that help explain how complex biological systems give rise to behavior. My long term goal is to use computational methods to better understand the brain, mental illness, and disease.
@@ -28,7 +26,6 @@ Some of the topics I have recently been working on include:
 - Exploring computational models used in cognitive neuroscience
 - Reading literature in computational biology and single cell genomics
 
-As I complete projects, I plan to document both the finished work and the process of building it.
 
 ## Technical Skills
 
